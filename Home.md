@@ -1,0 +1,1 @@
+HI. slingshot in 17.3 Mint showing some menu items twice..how to solve it?
